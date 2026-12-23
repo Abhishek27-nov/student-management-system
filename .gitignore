@@ -1,3 +1,19 @@
-students.json
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+
+# Virtual environment
+venv/
+
+# Private configuration
+secret_key.txt
+
+# Database and student data
+*.db
+students.json
+students_backup.json
+
+# Local backups
+*_backup.py
+*_backup.html
+*_phase*_backup.py

@@ -1,57 +1,69 @@
-Student Management System
+# Student Management System
 
-A simple, menu-driven Student Management System built using Python. It allows users to manage student records through a command-line interface.
+A web-based Student Management System built with Python Flask and SQLite.
 
-Features
+## Features
 
-- Add new student records
-- View all students
-- Search students by ID
-- Update student information
-- Delete students with confirmation
-- Prevent duplicate student IDs
-- Validate student names, ages, and courses
-- Store records permanently using JSON
+- Admin login and logout
+- Password hashing
+- Protected dashboard
+- Add, view, edit and delete student records
+- Search student records
+- Dashboard statistics
+- Export student records to CSV
+- SQLite database
+- Responsive dark-themed interface
 
-Technologies Used
+## Technologies Used
 
 - Python 3
-- JSON
-- File Handling
+- Flask
+- SQLite
+- HTML5
+- CSS3
+- JavaScript
+- Werkzeug
 
-Project Structure
+## Installation
 
-student-management-system/
-│
-├── main.py
-├── students.json
-└── README.md
+1. Clone the repository:
 
-How to Run
+   git clone YOUR_REPOSITORY_URL
 
-1. Install Python 3.
-2. Open the project folder in your terminal.
-3. Run:
+2. Open the project folder:
 
-python3 main.py
+   cd student-management-system
 
-Menu Options
+3. Create a virtual environment:
 
-1. Add Student
-2. View Students
-3. Search Student
-4. Update Student
-5. Delete Student
-6. Exit
+   python3 -m venv venv
 
-Data Storage
+4. Activate it:
 
-Student records are stored in "students.json", allowing data to remain available after the program closes.
+   source venv/bin/activate
 
-Author
+5. Install dependencies:
+
+   pip install -r requirements.txt
+
+6. Create an admin account:
+
+   python setup_admin.py
+
+7. Start the application:
+
+   python app.py
+
+8. Open http://127.0.0.1:5000 in your browser.
+
+## Database
+
+Student records and administrator credentials are stored locally in SQLite. Private database and secret-key files are excluded from Git.
+
+## Author
 
 Abhishek Choudhary
 
-Project Status
+## Project Status
 
-Completed core CRUD operations with JSON-based data storage.
+Core CRUD operations, authentication, database integration, CSV export and dashboard implemented.
