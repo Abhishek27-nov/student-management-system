@@ -67,3 +67,13 @@ Abhishek Choudhary
 ## Project Status
 
 Core CRUD operations, authentication, database integration, CSV export and dashboard implemented.
+## Screenshots
+
+### Login Page
+![Login Page](screenshots/login.jpg)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.jpg)
+
+### Student Profile
+![Student Profile](screenshots/student-profile.jpg)
